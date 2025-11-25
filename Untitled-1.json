@@ -1,0 +1,16 @@
+[
+    {
+        "nombre": "Rommel",
+        "peso": 70,
+        "altura": 1.75,
+        "gordura": 15,
+        "imc": 22.9
+    },
+    {
+        "nombre": "Maria",
+        "peso": 60,
+        "altura": 1.60,
+        "gordura": 20,
+        "imc": 23.4
+    }
+]
